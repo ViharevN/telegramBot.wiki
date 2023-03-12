@@ -4,9 +4,9 @@
 
 В проекте участвуют:
 
-[Вихарев Николай](https://github.com/ViharevN)
-[Хотенов Василий](https://github.com/VasiliyKhotenov13)
-[Кузьминых Алексей](https://github.com/Al3x3y86)
-[Заиграева Ольга](https://github.com/olgazaigraewa)
-[Мухаметзянов Эдуард](https://github.com/Edward-Kazan-Skypro)
-[Решетов Юрий](https://github.com/yura178500)
+* [Вихарев Николай](https://github.com/ViharevN)
+* [Хотенов Василий](https://github.com/VasiliyKhotenov13)
+* [Кузьминых Алексей](https://github.com/Al3x3y86)
+* [Заиграева Ольга](https://github.com/olgazaigraewa)
+* [Мухаметзянов Эдуард](https://github.com/Edward-Kazan-Skypro)
+* [Решетов Юрий](https://github.com/yura178500)
