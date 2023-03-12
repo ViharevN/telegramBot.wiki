@@ -9,7 +9,7 @@
 -[KeyBoardShelter.java]
 
 ## Класс для назначения основных параметров Telegram-бота 
-- TelegramBotUpdatesListener
+- [TelegramBotUpdatesListener]
 
 ## Классы, обеспечивающие хранение данных и сохранение их в БД:
 ### Классы-модели:
