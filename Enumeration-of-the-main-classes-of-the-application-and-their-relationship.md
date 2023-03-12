@@ -35,11 +35,11 @@
 - [ReportDataController.java]
 
 ## Классы-сервисы:
--[CatService.java]
--[DogService.java]
--[PersonCatService.java]
--[PersonDogService.java]
--[ReportDataService.java]
+- [CatService.java]
+- [DogService.java]
+- [PersonCatService.java]
+- [PersonDogService.java]
+- [ReportDataService.java]
 
 ## Файл конфигурации БД и настроек бота:
  - `src/main/resources/application.properties` - содержит токен бота, имя бота и настройки для соединения с БД (используется PostgresSql).
