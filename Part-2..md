@@ -64,6 +64,6 @@
 А сейчас самое время вернуться к карте компетенций и оценить свой прогресс. Откройте скопированный ранее вами документ и заполните его, отметив, какие знания и навыки вы успели приобрести, освоив 2, 3, 4 и 5 курсы программы, а также выполнив 3 курсовые работы. 
 
 Выполненные  задания: 
-- Название вашей команды
+- Название вашей команды javaDevFour
 - Ссылку на проект в Github https://github.com/ViharevN/telegramBot
 - Ссылка на страницу Miro с артефактами командной работы https://miro.com/app/board/uXjVPnO21qQ=/?track=true&utm_source=notification&utm_medium=email&utm_campaign=approve-request&utm_content=open-in-miro
