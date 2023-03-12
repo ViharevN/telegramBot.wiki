@@ -6,7 +6,7 @@
 - [TelegramBotConfiguration] - загрузка конфигурации бота (токена и имени бота).
 
 ## Класс для создание встроенной клавиатуры и назначения кнопок меню для Telegram-бота
--[KeyBoardShelter.java]
+- [KeyBoardShelter.java]
 
 ## Класс для назначения основных параметров Telegram-бота 
 - [TelegramBotUpdatesListener]
